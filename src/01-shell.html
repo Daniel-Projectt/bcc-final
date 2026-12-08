@@ -1,0 +1,146 @@
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">Final Review</p>
+    <h1>Biblical Care &amp; Counseling</h1>
+    <p class="sub">Biblical change &middot; the heart &amp; the life story &middot; stages &amp; skills &middot; case studies</p>
+    <svg class="orn" viewBox="0 0 320 44" aria-hidden="true"><use href="#flourish"/></svg>
+  </header>
+
+  <nav class="topics" role="tablist" aria-label="Topics">
+    <button class="topic-btn" role="tab" data-topic="guide"  aria-selected="true">Final Guide</button>
+    <button class="topic-btn" role="tab" data-topic="change" aria-selected="false">Biblical Change</button>
+    <button class="topic-btn" role="tab" data-topic="heart"  aria-selected="false">Heart &amp; Life Story</button>
+    <button class="topic-btn" role="tab" data-topic="skills" aria-selected="false">Stages &amp; Skills</button>
+    <button class="topic-btn" role="tab" data-topic="essays" aria-selected="false">Cases &amp; Essay</button>
+    <button class="topic-btn" role="tab" data-topic="exam"   aria-selected="false">Mock Exam</button>
+  </nav>
+
+  <div class="findrow" role="search">
+    <input id="findBox" type="search" autocomplete="off" spellcheck="false" placeholder="Find a term, name, verse or idea anywhere on the site" aria-label="Search the whole review">
+    <kbd>/</kbd>
+    <div class="findres" id="findRes" hidden></div>
+  </div>
+
+  <main>
+
+    <section class="topic" id="topic-guide">
+      <p class="intro">Everything the Final Exam Guidance asks you to review, in its own order and words. Check an item off once you can explain it without looking; <b>Study it</b> jumps to the full material.</p>
+      <div class="modes"><div class="seg" data-modes="guide">
+        <button type="button" data-mode="overview" aria-pressed="true">The review list</button>
+      </div></div>
+      <div class="panel" data-panel="guide/overview"><div id="guideRoot"></div></div>
+    </section>
+
+    <section class="topic" id="topic-change" hidden>
+      <p class="intro">How does a person change? God&rsquo;s work and ours, Ephesians and put off / put on, the whole church in care, and what to do with desire, sin, temptation and suffering.</p>
+      <div class="modes"><div class="seg" data-modes="change">
+        <button type="button" data-mode="notes" aria-pressed="true">Notes</button>
+        <button type="button" data-mode="cards" aria-pressed="false">Flashcards</button>
+        <button type="button" data-mode="match" aria-pressed="false">Match</button>
+        <button type="button" data-mode="quiz" aria-pressed="false">Quiz</button>
+      </div></div>
+      <div class="panel" data-panel="change/notes"><div id="changeNotes"></div></div>
+      <div class="panel" data-panel="change/cards" hidden>
+        <p class="hint">Front: the term. Back: what it means. Space flips, arrows move.</p>
+        <div class="toolbar"><button class="btn" type="button" id="changeShuffle">Shuffle deck</button></div>
+        <div id="changeCards"></div>
+      </div>
+      <div class="panel" data-panel="change/match" hidden>
+        <p class="hint">Tap a term, then the line that describes it.</p>
+        <div id="changeMatch"></div>
+      </div>
+      <div class="panel" data-panel="change/quiz" hidden>
+        <p class="hint">Multiple choice and true/false, like the exam. Keys <kbd>1</kbd>&ndash;<kbd>4</kbd> answer, <kbd>Enter</kbd> moves on.</p>
+        <div id="changeQuiz"></div>
+      </div>
+    </section>
+
+    <section class="topic" id="topic-heart" hidden>
+      <p class="intro">Drawing out the heart: the basic theology of the heart, the life story, and the three reframe tools &mdash; Fruit to Root, Life Circles and the Four Hearts.</p>
+      <div class="modes"><div class="seg" data-modes="heart">
+        <button type="button" data-mode="notes" aria-pressed="true">Notes</button>
+        <button type="button" data-mode="cards" aria-pressed="false">Flashcards</button>
+        <button type="button" data-mode="match" aria-pressed="false">Match</button>
+        <button type="button" data-mode="quiz" aria-pressed="false">Quiz</button>
+      </div></div>
+      <div class="panel" data-panel="heart/notes"><div id="heartNotes"></div></div>
+      <div class="panel" data-panel="heart/cards" hidden>
+        <p class="hint">Front: the term. Back: what it means. Space flips, arrows move.</p>
+        <div class="toolbar"><button class="btn" type="button" id="heartShuffle">Shuffle deck</button></div>
+        <div id="heartCards"></div>
+      </div>
+      <div class="panel" data-panel="heart/match" hidden>
+        <p class="hint">Tap a term, then the line that describes it.</p>
+        <div id="heartMatch"></div>
+      </div>
+      <div class="panel" data-panel="heart/quiz" hidden>
+        <p class="hint">Multiple choice and true/false, like the exam. Keys <kbd>1</kbd>&ndash;<kbd>4</kbd> answer, <kbd>Enter</kbd> moves on.</p>
+        <div id="heartQuiz"></div>
+      </div>
+    </section>
+
+    <section class="topic" id="topic-skills" hidden>
+      <p class="intro">The setting and the steps: a culture of care, intake, the S.O.S., the four stages, working with a passage of Scripture, and growth assignments.</p>
+      <div class="modes"><div class="seg" data-modes="skills">
+        <button type="button" data-mode="notes" aria-pressed="true">Notes</button>
+        <button type="button" data-mode="cards" aria-pressed="false">Flashcards</button>
+        <button type="button" data-mode="match" aria-pressed="false">Match</button>
+        <button type="button" data-mode="quiz" aria-pressed="false">Quiz</button>
+      </div></div>
+      <div class="panel" data-panel="skills/notes"><div id="skillsNotes"></div></div>
+      <div class="panel" data-panel="skills/cards" hidden>
+        <p class="hint">Front: the term. Back: what it means. Space flips, arrows move.</p>
+        <div class="toolbar"><button class="btn" type="button" id="skillsShuffle">Shuffle deck</button></div>
+        <div id="skillsCards"></div>
+      </div>
+      <div class="panel" data-panel="skills/match" hidden>
+        <p class="hint">Tap a term, then the line that describes it.</p>
+        <div id="skillsMatch"></div>
+      </div>
+      <div class="panel" data-panel="skills/quiz" hidden>
+        <p class="hint">Multiple choice and true/false, like the exam. Keys <kbd>1</kbd>&ndash;<kbd>4</kbd> answer, <kbd>Enter</kbd> moves on.</p>
+        <div id="skillsQuiz"></div>
+      </div>
+    </section>
+
+    <section class="topic" id="topic-essays" hidden>
+      <p class="intro">The exam ends with two detailed engagements with a case study and a short reflective essay. Answer each prompt out loud or on paper before you open its outline.</p>
+      <div class="modes"><div class="seg" data-modes="essays">
+        <button type="button" data-mode="cases" aria-pressed="true">Case Studies</button>
+        <button type="button" data-mode="outlines" aria-pressed="false">Essay Outlines</button>
+        <button type="button" data-mode="practice" aria-pressed="false">Practice</button>
+        <button type="button" data-mode="match" aria-pressed="false">Match</button>
+        <button type="button" data-mode="quiz" aria-pressed="false">Quiz</button>
+      </div></div>
+      <div class="panel" data-panel="essays/cases"><div id="essayCases"></div></div>
+      <div class="panel" data-panel="essays/outlines" hidden><div id="essayOutlines"></div></div>
+      <div class="panel" data-panel="essays/practice" hidden><div id="essayPractice"></div></div>
+      <div class="panel" data-panel="essays/match" hidden>
+        <p class="hint">Tap a name, then the line that describes the case.</p>
+        <div id="casesMatch"></div>
+      </div>
+      <div class="panel" data-panel="essays/quiz" hidden>
+        <p class="hint">Questions on the facts of the cases. Keys <kbd>1</kbd>&ndash;<kbd>4</kbd> answer, <kbd>Enter</kbd> moves on.</p>
+        <div id="casesQuiz"></div>
+      </div>
+    </section>
+
+    <section class="topic" id="topic-exam" hidden>
+      <p class="intro">Multiple choice, true/false and identification, drawn from every topic and reshuffled each time. Instant feedback with the reason.</p>
+      <div class="modes"><div class="seg" data-modes="exam">
+        <button type="button" data-mode="mock" aria-pressed="true">Mock exam</button>
+      </div></div>
+      <div class="panel" data-panel="exam/mock"><div id="mockExam"></div></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Built from the Unit 3 and Unit 4 lectures and the Final Exam Guidance. Practice questions are written from the slides; they are not the exam&rsquo;s questions.</p>
+    <span class="keys">Search <kbd>/</kbd> &nbsp;&middot;&nbsp; Flashcards <kbd>&larr;</kbd> <kbd>&rarr;</kbd> <kbd>Space</kbd> &nbsp;&middot;&nbsp; Quizzes <kbd>1</kbd>&ndash;<kbd>4</kbd> <kbd>Enter</kbd></span>
+  </footer>
+
+</div>
+
+<button class="totop" type="button" id="toTop" aria-label="Back to top" title="Back to top">&#9650;</button>
