@@ -324,7 +324,7 @@ $$(".seg[data-modes]").forEach(function(seg){
 document.addEventListener("keydown", function(e){
   var t = e.target, tag = (t && t.tagName) || "";
   if(/INPUT|TEXTAREA|SELECT/.test(tag)) return;
-  if(e.key === "/"){ e.preventDefault(); window.scrollTo({top:0, behavior:"smooth"}); findBox.focus(); return; }
+  if(e.key === "/" && findBox.offsetParent){ e.preventDefault(); window.scrollTo({top:0, behavior:"smooth"}); findBox.focus(); return; }
   if(tag === "BUTTON" && (e.key === " " || e.key === "Enter")) return;
   var h = KEYS[currentTopic+"/"+currentMode[currentTopic]];
   if(h && h(e)) e.preventDefault();
