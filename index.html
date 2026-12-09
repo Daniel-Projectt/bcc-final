@@ -601,7 +601,7 @@ details.outline summary{font-size:20.5px;font-weight:600}
     <button class="topic-btn" role="tab" data-topic="exam"   aria-selected="false">Mock Exam</button>
   </nav>
 
-  <div class="findrow" role="search" style="display:none">
+  <div class="findrow" role="search">
     <input id="findBox" type="search" autocomplete="off" spellcheck="false" placeholder="Find a term, name, verse or idea anywhere on the site" aria-label="Search the whole review">
     <kbd>/</kbd>
     <div class="findres" id="findRes" hidden></div>
@@ -723,7 +723,7 @@ details.outline summary{font-size:20.5px;font-weight:600}
 
   <footer>
     <p>Built from the Unit 3 and Unit 4 lectures and the Final Exam Guidance. Practice questions are written from the slides; they are not the exam&rsquo;s questions.</p>
-    <span class="keys">Flashcards <kbd>&larr;</kbd> <kbd>&rarr;</kbd> <kbd>Space</kbd> &nbsp;&middot;&nbsp; Quizzes <kbd>1</kbd>&ndash;<kbd>4</kbd> <kbd>Enter</kbd></span>
+    <span class="keys">Search <kbd>/</kbd> &nbsp;&middot;&nbsp; Flashcards <kbd>&larr;</kbd> <kbd>&rarr;</kbd> <kbd>Space</kbd> &nbsp;&middot;&nbsp; Quizzes <kbd>1</kbd>&ndash;<kbd>4</kbd> <kbd>Enter</kbd></span>
   </footer>
 
 </div>
@@ -2033,7 +2033,7 @@ $$(".seg[data-modes]").forEach(function(seg){
 document.addEventListener("keydown", function(e){
   var t = e.target, tag = (t && t.tagName) || "";
   if(/INPUT|TEXTAREA|SELECT/.test(tag)) return;
-  if(e.key === "/" && findBox.offsetParent){ e.preventDefault(); window.scrollTo({top:0, behavior:"smooth"}); findBox.focus(); return; }
+  if(e.key === "/"){ e.preventDefault(); window.scrollTo({top:0, behavior:"smooth"}); findBox.focus(); return; }
   if(tag === "BUTTON" && (e.key === " " || e.key === "Enter")) return;
   var h = KEYS[currentTopic+"/"+currentMode[currentTopic]];
   if(h && h(e)) e.preventDefault();
